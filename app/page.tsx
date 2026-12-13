@@ -13,9 +13,10 @@ export default function Home() {
       <article className="prose dark:prose-invert max-w-none">
         <h1>Junhong Wang</h1>
         <p>
-          Software engineer working on AI agents, local model runtimes, voice
-          systems, and native product engineering across macOS, iOS, web, and
-          backend systems.
+          Software engineer in Los Angeles. From 2020 to 2023 I worked at
+          AppFolio, mostly on Lisa, its AI leasing assistant. Since July 2023
+          I&apos;ve been an early engineer at an AI startup, where the product
+          has changed direction several times.
         </p>
 
         <ol className="not-prose space-y-7">
@@ -49,14 +50,14 @@ const backgroundItems = [
     period: "July 2023 - Present",
     href: "/stealth-startup",
     description:
-      "Early engineering work across native AI agents, workspace context, voice interaction, and Apple-silicon model runtimes.",
+      "Early engineer at an AI startup. I built seven product directions in three years, including a teachable desktop browser, a voice assistant that manages AI agents, and an on-device model runtime. Several ended when a large provider shipped the same capability cheaper or better.",
   },
   {
     title: "AppFolio",
-    period: "May 2021 - July 2023",
+    period: "May 2021 - June 2023",
     href: "/appfolio",
     description:
-      "Software engineering work on Lisa, AppFolio's AI leasing assistant, plus operator workflows, scheduling logic, integration boundaries, and a revenue management MVP.",
+      "Worked on Lisa, AppFolio's AI leasing assistant: scheduling logic, calendar integrations, and the tools operators used when the AI handed a conversation to a person. Then helped build a revenue management MVP and led Lisa's integration into AppFolio Property Manager.",
   },
   {
     title: "UCLA",

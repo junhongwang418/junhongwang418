@@ -2,17 +2,22 @@
 
 July 2023 - Present
 
-I joined a stealth startup as an early engineer. The product changed direction several times, so my work is best understood as a sequence of focused engineering bets rather than one stable product line.
+I joined an AI startup as an early engineer in July 2023. Over three years the product went through seven directions. Each time a new AI capability looked promising, I built the product to test it.
 
-Across those pivots, I worked on native desktop and mobile apps, capture workflows, AI agents, voice interaction, and local model runtimes. The common thread was turning rough AI capabilities into product surfaces that had state, permissions, latency budgets, and failure modes a user could live with.
+## Timeline
 
-## Core Areas
-
-- **Product engineering:** Native and web-facing product surfaces across desktop, mobile, browser-adjacent workflows, and supporting tools.
-- **Agent systems:** Session state, workspace access, context gathering, tool execution, browser context, and runtime reliability.
-- **Spatial and interactive media:** Mobile room capture, floorplan workflows, 3D character rendering, animation, and audio-linked interaction.
-- **Voice and multimodal interaction:** Speech input, turn detection, audio quality, speaker-aware flows, and realtime speech output.
-- **Local model infrastructure:** Apple-silicon inference, model packaging, streaming runtimes, structured output, and local serving.
+<table>
+<thead><tr><th>When</th><th>Direction</th><th>What happened</th></tr></thead>
+<tbody>
+<tr><td>Oct 2023</td><td>Spatial capture (iPhone LiDAR room scans)</td><td>Didn't become the main product</td></tr>
+<tr><td>Nov–Dec 2023</td><td>AI office assistant (iOS)</td><td>Stopped: going through the AI was often worse than messaging the person directly</td></tr>
+<tr><td>Jan–Jun 2024</td><td>Teachable browser (Electron)</td><td>Replaced; its browser and capture parts carried into later agent work</td></tr>
+<tr><td>Aug–Oct 2024</td><td>Virtual try-on (diffusion models)</td><td>Stopped: quality wasn't consistent, and large labs were moving fast</td></tr>
+<tr><td>Nov 2024–Apr 2025</td><td>AI character companion (voice, 3D animation)</td><td>Stopped: good full-body animation needed its own data pipeline</td></tr>
+<tr><td>May–Dec 2025</td><td>Voice assistant that manages AI agents (macOS)</td><td>Stopped: Claude Code and Codex built in session management</td></tr>
+<tr><td>Jan–Jun 2026</td><td>Local AI runtime (Apple silicon)</td><td>Stopped: one Mac couldn't serve a whole company, and hosted models got cheap</td></tr>
+</tbody>
+</table>
 
 ## Selected Work
 
@@ -85,28 +90,16 @@ The direction stayed exploratory because making it good would likely require a p
 <a id="2025-07-16-app-browser-context-tracking"></a>
 <a id="2025-08-19-browser-context-workspace-context"></a>
 
-## May 2025 - October 2025 - Agent Workspace
+## May 2025 - December 2025 - Voice Assistant
 
-After that, much of my work shifted toward a native workspace for coding agents. The product thesis was that developers would need a better way to manage multiple long-running agent sessions: foreground work, background agents, workspace permissions, context, tool execution, transcripts, and handoffs between related tasks.
+We believed people would mainly talk to AI by voice, and that they should talk to one assistant instead of juggling separate AI sessions. The assistant would take a spoken request, hand the work to agents running in the background, and keep track of all of them for the user.
 
-I worked on session behavior, transcript reliability, workspace access, context capture, compaction behavior, provider fallback paths, permission boundaries, external tool integration, browser content capture, local development URL handling, file interaction reliability, task delegation, debug panels, process coordination, event history, tool result rendering, and interruption behavior.
+It started in late May as a Mac app for running Claude Code on several tasks at once, and voice became the focus in early June. Underneath, the assistant needed to run and manage agents: each task got its own copy of the repository, and Codex was added later as a backup to Claude Code. I built session management, conversation compaction modeled on how Claude Code compacts, background agents that could fork from a conversation, and Gmail and Slack integrations over MCP. Later we replaced Claude Code with our own agent loop. The second part was the voice stack, run on the device where possible: detecting when the user starts and stops talking, stopping the assistant when interrupted, recognizing who is speaking, and streaming speech output.
 
-The core systems problem was balancing autonomy with product reliability. The assistant needed enough workspace and context access to be useful, but the product still needed predictable permissions, recoverable tool behavior, stable session state, and clear user-facing boundaries.
-
-The work moved the product toward explicit session ownership, clearer workspace permissions, narrower context capture, better process visibility, and better separation between structured tools, browser context, and visible user interaction. The direction became less compelling as first-party coding-agent apps matured: once official tools covered the core session and workspace experience, a separate management layer needed a much sharper advantage than we had.
+The direction ended mainly because Claude Code and Codex built their own session management, including sending messages between sessions, which was the core of what we were building. Voice had a second problem: cloud providers offered better speech features at prices users already accepted.
 
 <a id="2025-11-21-speaker-id-diarization-voiceprints"></a>
 <a id="2025-12-22-tts-vibevoice-realtime-output"></a>
-
-## November 2025 - December 2025 - Local Voice Stack
-
-Voice became another sustained thread because a realtime assistant is only useful if the conversation mechanics work, and cloud speech APIs can become expensive at scale. The thesis was that more of the voice stack could run locally: speech detection, turn detection, transcription support, speaker awareness, and speech output.
-
-I worked on voice activity detection, turn detection, trigger behavior, transcription finalization, audio quality investigation, device behavior, speaker-aware flows, local model experiments, realtime speech output, text chunking, pronunciation cleanup, echo-cancellation experiments, and audio-output performance.
-
-The hard product problem was timing. The system needed to know when the user started speaking, when they stopped, whether they interrupted the assistant, whether the audio was good enough to act on, and how quickly the assistant could respond without hurting quality.
-
-This work moved voice toward a clearer realtime pipeline with better buffering, device awareness, observability, identity signals, interruption handling, and speech-output performance. The product case was weak because large cloud providers could bundle higher-quality speech features into their platforms at prices users already accepted. Local voice reduced marginal cost and improved privacy, but that was not enough if the quality was worse and customers did not have a clear reason to adopt a separate platform.
 
 <a id="2026-01-23-coreml-neural-engine-runtime"></a>
 <a id="2026-04-28-mlx-local-llm-engine"></a>
