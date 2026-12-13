@@ -2,21 +2,33 @@
 
 May 2021 - June 2023
 
-I worked at AppFolio from May 2021 to June 2023, first as a Software Engineer and then as Software Engineer II. Most of my work was on Lisa, AppFolio's AI leasing assistant. Near the end, I moved onto an early revenue management MVP.
+I worked at AppFolio from May 2021 to June 2023, first as a Software Engineer and, from August 2022, as Software Engineer II. Most of my work was on Lisa, AppFolio's AI leasing assistant. In my last year I also worked on a new revenue management product.
 
-## Core Areas
+## Lisa
 
-- **AI leasing assistant:** I became a key contributor to Lisa, a conversational assistant that helped prospective tenants schedule showings over SMS and email.
-- **Operator workflows:** I improved the command center used by human operators when Lisa needed fallback handling, including template responses and scheduling flows.
-- **Bot logic:** I added product logic so Lisa could handle more complicated leasing conversations, such as counteroffers for showing times.
-- **Architecture and maintainability:** I introduced adapter-style boundaries for third-party email/calendar integrations and pushed for high test coverage to support safe refactoring.
-- **Revenue management MVP:** I contributed to an early revenue management product, learning Ruby on Rails, RBS, backend-for-frontend architecture, and AppFolio's larger platform.
-- **Engineering tooling:** I led an initial Sourcegraph trial to improve codebase-wide visibility and helped transition ownership after the trial proved useful.
+Lisa texted and emailed prospective tenants and scheduled property showings for property managers. It came from Dynasty, a startup AppFolio acquired. The team was five or six engineers, a QA engineer, a product manager and an engineering manager.
 
-## Technical Details
+Lisa was built before large language models. A classifier labeled each incoming message, and rules decided what to do next. When Lisa wasn't confident, a human operator took over the conversation.
 
-The Lisa work sat between product workflow, ML-backed classification, and human-in-the-loop operations. A bot response could depend on message classification, scheduling state, calendar-provider data, operator fallback behavior, and customer-visible conversation history. Reliability and clear business logic mattered more than simply calling a model.
+- Counteroffers. When a prospect turned down the showing time Lisa offered, the conversation used to go to a human operator. I added a new message classification and the logic for Lisa to propose another time itself.
+- Translation for operators. I added translation of incoming messages with DeepL, so operators could handle conversations in languages they didn't speak without copying text into Google Translate.
+- Lead parsing. Leads arrived as emails from many listing sites. Lisa parsed them with a template per site and fell back to a machine-learning model for sites without one. I worked on this parser.
+- Property management sync. Because Lisa started outside AppFolio, it synced with several property management systems, including Yardi and AppFolio Property Manager. After the acquisition, AppFolio's system became the main connector, and I added features to that integration.
+- Calendar sync. I worked on syncing showings with Google and Microsoft calendars, and added an adapter layer so each provider's data was converted into one format before it reached the scheduling logic.
+- Application forecast. I worked on a forecast of how many rental applications a property would receive, based on seasonal trends and past data.
+- Operator tools. I improved the command center operators used when Lisa handed them a conversation, including its reply templates.
 
-One recurring architecture problem was integration shape. Lisa had to talk to different third-party providers, such as Google and Microsoft calendar APIs, but the product logic needed a common event model. I worked on adapter-style boundaries so provider-specific API responses were converted before they reached core scheduling logic. That made the code easier to test and reduced the spread of provider-specific conditionals.
+Engineers sometimes joined customer support on visits to property management offices. I went along to watch how clients used the product and hear what they wanted from it.
 
-The revenue management work was a different kind of ramp-up: I moved into Ruby on Rails and BFF-style backend work, learned a new domain quickly, and helped deliver an MVP in an established enterprise codebase.
+When a new engineer joined the team, I helped them get started through pair programming and code reviews.
+
+## Revenue management
+
+After my promotion I moved to a new product that recommended rent prices for each unit. I worked on its Ruby on Rails backend and its frontend, learning Rails and AppFolio's larger codebase along the way. It launched to a first group of beta customers, with features rolled out in batches.
+
+## Other
+
+- Contributed small features to react-gears, AppFolio's open-source React component library.
+- Led a trial of Sourcegraph for code search across AppFolio's codebase.
+
+Stack: Java, TypeScript, React, GraphQL, MySQL and AWS on Lisa; Ruby on Rails, TypeScript and Next.js on revenue management.

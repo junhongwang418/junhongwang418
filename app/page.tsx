@@ -57,7 +57,7 @@ const backgroundItems = [
     period: "May 2021 - June 2023",
     href: "/appfolio",
     description:
-      "Worked on Lisa, AppFolio's AI leasing assistant: scheduling logic, calendar integrations, and the tools operators used when the AI handed a conversation to a person. Then helped build a revenue management MVP and led Lisa's integration into AppFolio Property Manager.",
+      "Worked on Lisa, AppFolio's AI leasing assistant: scheduling logic, calendar integrations, and the tools operators used when the AI handed a conversation to a person. Then worked on a new product that recommended rent prices.",
   },
   {
     title: "UCLA",
