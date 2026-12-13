@@ -24,11 +24,11 @@ When a new engineer joined the team, I helped them get started through pair prog
 
 ## Revenue management
 
-After my promotion I moved to a new product that recommended rent prices for each unit. I worked on its Ruby on Rails backend and its frontend, learning Rails and AppFolio's larger codebase along the way. It launched to a first group of beta customers, with features rolled out in batches.
+After my promotion I moved to a new product that recommended rent prices for each unit. I worked on its frontend. It launched to a first group of beta customers, with features rolled out in batches.
 
 ## Other
 
 - Contributed small features to react-gears, AppFolio's open-source React component library.
 - Led a trial of Sourcegraph for code search across AppFolio's codebase.
 
-Stack: Java, TypeScript, React, GraphQL, MySQL and AWS on Lisa; Ruby on Rails, TypeScript and Next.js on revenue management.
+Stack: Java, TypeScript, React, GraphQL, MySQL and AWS on Lisa; TypeScript, Next.js and GraphQL on revenue management.
