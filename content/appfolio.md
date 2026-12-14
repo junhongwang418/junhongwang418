@@ -14,7 +14,7 @@ Lisa was built before large language models. A classifier labeled each incoming 
 - Translation for operators. I added translation of incoming messages with DeepL, so operators could handle conversations in languages they didn't speak without copying text into Google Translate.
 - Lead parsing. Leads arrived as emails from many listing sites. Lisa parsed them with a template per site and fell back to a machine-learning model for sites without one. I worked on this parser.
 - Property management sync. Because Lisa started outside AppFolio, it synced with several property management systems, including Yardi and AppFolio Property Manager. After the acquisition, AppFolio's system became the main connector, and I added features to that integration.
-- Calendar sync. I worked on syncing showings with Google and Microsoft calendars, and added an adapter layer so each provider's data was converted into one format before it reached the scheduling logic.
+- Calendar sync. I worked on syncing showings with Google and Microsoft calendars.
 - Application forecast. I worked on a forecast of how many rental applications a property would receive, based on seasonal trends and past data.
 - Operator tools. I improved the command center operators used when Lisa handed them a conversation, including its reply templates.
 
