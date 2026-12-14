@@ -15,7 +15,7 @@ export default function Home() {
         <p>
           Software engineer in Los Angeles. From 2020 to 2023 I worked at
           AppFolio, mostly on Lisa, its AI leasing assistant. Since July 2023
-          I&apos;ve been an early engineer at an AI startup, where the product
+          I&apos;ve been a founding engineer at an AI startup, where the product
           has changed direction several times.
         </p>
 
@@ -50,7 +50,7 @@ const backgroundItems = [
     period: "July 2023 - Present",
     href: "/stealth-startup",
     description:
-      "Early engineer at an AI startup. I built seven product directions in three years, including a teachable desktop browser, a voice assistant that manages AI agents, and an on-device model runtime. Several ended when a large provider shipped the same capability cheaper or better.",
+      "Founding engineer at an AI startup. I built seven product directions in three years, including a teachable desktop browser, a voice assistant that manages AI agents, and an on-device model runtime. Several ended when a large provider shipped the same capability cheaper or better.",
   },
   {
     title: "AppFolio",
