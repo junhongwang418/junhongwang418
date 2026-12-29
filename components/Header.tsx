@@ -5,7 +5,7 @@ import { ThemeToggle } from "./ThemeToggle";
 const primaryLinks = [
   { href: "/ucla", label: "UCLA" },
   { href: "/appfolio", label: "AppFolio" },
-  { href: "/stealth-startup", label: "Stealth Startup" },
+  { href: "/fadeaway", label: "Fadeaway" },
 ];
 
 const profileLinks = [

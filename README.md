@@ -4,7 +4,7 @@ I'm Junhong Wang, a software engineer in Los Angeles working on AI products acro
 
 #### 💼 Work Experience
 
-- Software Engineer: [Stealth Startup](https://www.linkedin.com/company/stealth-startup-51/) · July 2023 - Present · Los Angeles, CA.
+- Software Engineer: [Fadeaway](https://fadeaway.com/) · July 2023 - Present · Los Angeles, CA.
 - Software Engineer II: [AppFolio, Inc](https://www.appfolio.com/) · Aug 2022 - Jun 2023 · Los Angeles, CA.
 - Software Engineer: [AppFolio, Inc](https://www.appfolio.com/) · May 2021 - Aug 2022 · Los Angeles, CA.
 - Software Engineer Intern: [AppFolio, Inc](https://www.appfolio.com/) · Jun 2020 - Sep 2020 · Los Angeles, CA.

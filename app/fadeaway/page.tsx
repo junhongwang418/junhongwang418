@@ -2,9 +2,9 @@ import { getStartupMarkdownPage } from "@/lib/content";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Stealth Startup | Junhong Wang",
+  title: "Fadeaway | Junhong Wang",
   description:
-    "Stealth startup employment and project details for Junhong Wang.",
+    "Junhong Wang’s work at Fadeaway.",
 };
 
 export default async function StartupPage() {

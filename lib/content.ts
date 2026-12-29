@@ -11,15 +11,15 @@ export async function getMarkdownPage(slug: string) {
 
 export async function getStartupMarkdownPage() {
   const markdown = fs.readFileSync(
-    path.join(contentDirectory, "stealth-startup.md"),
+    path.join(contentDirectory, "fadeaway.md"),
     "utf8"
   );
-  return markdownPage("stealth-startup", markdown, true);
+  return markdownPage("fadeaway", markdown, true);
 }
 
 export function getStartupProjectSlugs() {
   const markdown = fs.readFileSync(
-    path.join(contentDirectory, "stealth-startup.md"),
+    path.join(contentDirectory, "fadeaway.md"),
     "utf8"
   );
   return Array.from(markdown.matchAll(/<a id="([^"]+)"><\/a>/g)).map(

@@ -1,8 +1,8 @@
-# Stealth Startup: Software Engineer
+# Fadeaway: Software Engineer
 
 July 2023 - Present
 
-I joined an AI startup as a founding engineer in July 2023. Over three years the product went through seven directions. Each time a new AI capability looked promising, I built the product to test it.
+I joined Fadeaway as a founding engineer in July 2023. Over three years the product went through seven directions. Each time a new AI capability looked promising, I built the product to test it.
 
 ## Timeline
 

@@ -12,5 +12,5 @@ interface StartupProjectProps {
 }
 
 export default function StartupProjectRedirect(props: StartupProjectProps) {
-  redirect(`/stealth-startup#${props.params.slug}`);
+  redirect(`/fadeaway#${props.params.slug}`);
 }
